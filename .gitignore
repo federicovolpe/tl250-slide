@@ -1,0 +1,20 @@
+# Whitelist: solo HTML (mappe e schemi animati)
+*
+!*/
+!*.html
+!README.md
+!.gitignore
+# Mai pubblicare
+**/sorgenti*/
+**/_sorgenti*/
+**/bak_*/
+**/_prova/
+**/esempi/
+**/node_modules/
+*.pdf
+*.mp4
+*.mp3
+*.odp
+*.pptx
+*.py
+*.txt
