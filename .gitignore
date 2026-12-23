@@ -3,6 +3,7 @@
 !*/
 !*.html
 !README.md
+!LICENSE
 !.gitignore
 # Mai pubblicare
 **/sorgenti*/
@@ -18,3 +19,6 @@
 *.pptx
 *.py
 *.txt
+
+# materiale locale: mai pubblicare
+_locale/
